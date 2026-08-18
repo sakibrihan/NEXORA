@@ -1,0 +1,8 @@
+{
+  "name": "Remix NEXORA – AI Student Growth \u0026 Tech Discovery",
+  "description": "AI-powered student growth and technology discovery platform that transforms short-form content consumption into genuine tech skills and careers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
